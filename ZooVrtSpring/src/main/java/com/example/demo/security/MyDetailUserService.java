@@ -15,7 +15,7 @@ public class MyDetailUserService implements UserDetailsService{
 
 	@Autowired
 	KorisnikRepository userrep;
-	//nesti
+	
 	@Override
 	public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
 		Korisnik u = userrep.findByKorisnickoIme(username);
