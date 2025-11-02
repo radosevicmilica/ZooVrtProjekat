@@ -1,0 +1,41 @@
+2025-11-02 14:25:03,388 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2025-11-02 14:25:32,364 [Worker-17: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT @ D:\ZooVrtProjekat\ZooVrtJPA\pom.xml.
+2025-11-02 14:25:33,390 [Worker-17: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - The artifact org.hibernate:hibernate-core:jar:6.0.0.Final has been relocated to org.hibernate.orm:hibernate-core:jar:6.0.0.Final
+2025-11-02 14:25:33,391 [Worker-17: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - The artifact mysql:mysql-connector-java:jar:8.0.32 has been relocated to com.mysql:mysql-connector-j:jar:8.0.32: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+2025-11-02 14:25:34,166 [Worker-17: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-11-02 14:25:34,171 [Worker-17: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\java to target\classes
+2025-11-02 14:25:34,184 [Worker-17: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-11-02 14:25:34,184 [Worker-17: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtJPA\src\test\resources
+2025-11-02 14:25:37,101 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-11-02 14:25:37,104 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\java to target\classes
+2025-11-02 14:25:37,150 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-11-02 14:25:37,151 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtJPA\src\test\resources
+2025-11-02 14:25:41,007 [Worker-18: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example:ZooVrtSpring:0.0.1-SNAPSHOT @ D:\ZooVrtProjekat\ZooVrtSpring\pom.xml.
+2025-11-02 14:25:41,831 [Worker-18: Building] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier  to /ZooVrtJPA/target/classes
+2025-11-02 14:25:42,707 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:25:42,726 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:25:42,757 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:25:45,156 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:25:45,160 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:25:45,173 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:26:02,223 [Worker-3: Launching ZooVrtSpring - ZooVrtSpringApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier null to /ZooVrtJPA/target/classes
+2025-11-02 14:26:02,453 [Worker-3: Launching ZooVrtSpring - ZooVrtSpringApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier null to /ZooVrtJPA/target/classes
+2025-11-02 14:26:02,644 [Worker-3: Launching ZooVrtSpring - ZooVrtSpringApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier null to /ZooVrtJPA/target/classes
+2025-11-02 14:27:16,381 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:27:16,398 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:27:16,405 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:27:26,522 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:27:26,543 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:27:26,551 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:27:35,651 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:27:35,669 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:27:35,680 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:27:44,113 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:27:44,131 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:27:44,141 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:27:50,639 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-02 14:27:50,653 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 5 resources from src\main\resources to target\classes
+2025-11-02 14:27:50,662 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ZooVrtProjekat\ZooVrtSpring\src\test\resources
+2025-11-02 14:28:16,452 [Worker-20: Launching ZooVrtSpring - ZooVrtSpringApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier null to /ZooVrtJPA/target/classes
+2025-11-02 14:28:16,898 [Worker-20: Launching ZooVrtSpring - ZooVrtSpringApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier null to /ZooVrtJPA/target/classes
+2025-11-02 14:28:17,163 [Worker-20: Launching ZooVrtSpring - ZooVrtSpringApplication] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/ZooVrtJPA: ZooVrtJPA:ZooVrtJPA:0.0.1-SNAPSHOT with classifier null to /ZooVrtJPA/target/classes
